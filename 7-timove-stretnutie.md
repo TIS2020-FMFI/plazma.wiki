@@ -42,7 +42,7 @@ Prítomní:
 
 - Kika: doplniť kapitoly 1.1, 1.2; Dohodnúť stretko so zadávateľom; 
       Úprava použvateľského rozhrania: GPIB adresa?, zlúčenie GPIB so State?, Project name, Sweep checkboxy, Frame npr. 5 / 10
-- Staník: doplniť kapitoly 1.1, 1.2; pomoc so sekvenčným diagramom; triedny diagram a rozdelenie prace; 
+- Staník: doplniť kapitoly 1.1, 1.2; pomoc so sekvenčným diagramom; triedny diagram a rozdelenie práce; 
 - Marco: Component diagram skrášliť a popísať uzly 
 - Samík: Doplniť popis funkcií v 2.2.1, prípadne aj 2.2.2
 - Barby: vylepsit sekvenčný diagram, urobiť stavový diagram
