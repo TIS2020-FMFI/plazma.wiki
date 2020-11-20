@@ -36,7 +36,7 @@ Prítomní:
 7. Prediskutovať agendu ďalšieho stretnutia a úlohy na tento týždeň
 
 
-# Úlohy na tento týždeň - do štvrtku
+# Úlohy na tento týždeň
 
 - Kika: doplnit kapitoly 1.1, 1.2; Dohodnúť stretko so zadávateľom; 
       Úprava použvateľského rozhrania: GPIB adresa?, zlúčenie s State?, Project name, Sweep checkboxy, Frame npr. 5 / 10
