@@ -16,6 +16,7 @@ Prítomní:
 
 3. Návrh
     * Spoločne sme si prešli cez celý Návrh, doplnili niektoré veci a dohodli sa na ostatných
+    * Upravy použivateľského rozhrania
 
 4. Overiť component diagram
     * Vylepšili sme component diagram
