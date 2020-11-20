@@ -33,6 +33,7 @@ Prítomní:
     * Switch to local = connect/dc? Ostatné funkcie budu šedé keď bude switchnutý?
     * Save calib, state, project - ukázať mu ako to máme navrhnuté pomocou GUI a zistiť či to naozaj tak chce
     * Project name bude šedým? Šedým bude dátum a keď sa klikne tak zmizne?
+    * Ako presne funguje Adjust?  - Zmení to kalibráciu? Ak áno tak či sa hneď tá zmenená ma vyčítať z prístroja? Alebo to len upraví dáta a majú sa zase vyčítať dáta z prístroja?
 
 7. Prediskutovať agendu ďalšieho stretnutia a úlohy na tento týždeň
 
